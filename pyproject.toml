@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recordmatch-core"
+version = "0.2.0"
+description = "Conservative and explainable structured record validation and matching"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = "MIT"
+license-files = ["LICENSE"]
+
+
+keywords = ["data-quality", "record-linkage", "deduplication", "matching"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+
+[project.urls]
+Repository = "https://github.com/13santa/recordmatch-core"
+Issues = "https://github.com/13santa/recordmatch-core/issues"
+
+[tool.setuptools.packages.find]
+include = ["recordmatch_core*"]
